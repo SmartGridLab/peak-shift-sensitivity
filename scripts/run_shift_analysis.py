@@ -7,7 +7,7 @@
 Example:
   python scripts/run_shift_analysis.py \
     --actual   data/fixtures/actual_demand_2024_08_05.csv \
-    --forecast data/fixtures/lstm_forecast_2024_08_05.csv \
+    --forecast data/fixtures/lstm_august_2024_08_05__shift_0slot.csv \
     --date 2024-08-05 \
     --out-dir data/output/peak_shift
 
