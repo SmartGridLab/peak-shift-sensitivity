@@ -1,4 +1,4 @@
-"""Fixed-model, daily 48-slot forecasts from verified private ENERES inputs.
+"""Fixed-model, daily 48-slot forecasts from verified Tokyo-area demand inputs.
 
 Every origin is 00:00 JST. Only observations strictly before that origin enter
 features. Observations from earlier evaluation days are available as history;

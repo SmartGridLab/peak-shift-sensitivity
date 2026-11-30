@@ -40,8 +40,13 @@ installation should be needed.
 ### Bundled fixtures (`data/fixtures/`)
 
 - `actual_demand_2024_08_05.csv` — actual demand of the target day (2024-08-05).
-- `lstm_august_2024_08_05.csv`, `lstm_forecast_2024_08_05.csv` — the LSTM
-  forecast used in the paper.
+- `lstm_august_2024_08_05.csv` — the LSTM forecast used in the paper.
+  The zero-shift fixture `lstm_august_2024_08_05__shift_0slot.csv` contains
+  the same predictions with the historical column names.
+- `lstm_forecast_2024_08_05.csv` — legacy fixture with values identical to
+  the actual demand. The current commands use the zero-shift fixture.
+  The original `make shift-analysis` also used the zero-shift fixture when
+  present, so the initial-submission Table 8 values are unaffected.
 - `lstm_august_2024_08_05__shift_{-8..+8}slot.csv` — the forecast circularly
   shifted by −8 to +8 slots (1 slot = 30 min), generated with
   `scripts/shift_forecast_peak.py`.

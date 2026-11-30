@@ -14,8 +14,8 @@ SHIFT          ?= 0
 VERSION        ?=
 
 ACTUAL_CSV     := $(FIXTURES)/actual_demand_2024_08_05.csv
-FORECAST_CSV   := $(FIXTURES)/lstm_forecast_2024_08_05.csv
 FIXTURE_PREFIX := lstm_august_2024_08_05__shift
+FORECAST_CSV   := $(FIXTURES)/$(FIXTURE_PREFIX)_0slot.csv
 
 .DEFAULT_GOAL := help
 
